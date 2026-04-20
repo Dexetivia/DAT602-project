@@ -21,11 +21,11 @@ The goal is to investigate and detect **Stored Cross-Site Scripting (Stored XSS)
 <!--  CONFIG FOR README.md   -->
 
 <!-- Repo info Shields -->
-[last-commit-shield]: https://img.shields.io/github/last-commit/erikpersson0884/screenit2/main?style=for-the-badge&cacheSeconds=30
+[last-commit-shield]: https://img.shields.io/github/last-commit/Dexetivia/DAT602-project/main?style=for-the-badge&cacheSeconds=30
 
 
 [last-commit-url]: https://github.com/Dexetivia/DAT602-project/commits/main
-[repo-size-shield]: https://img.shields.io/github/repo-size/erikpersson0884/screenit2?style=for-the-badge&cacheSeconds=60
+[repo-size-shield]: https://img.shields.io/github/repo-size/Dexetivia/DAT602-project?style=for-the-badge&cacheSeconds=60
 [repo-size-url]: https://github.com/Dexetivia/DAT602-project
 [author-shield]: https://img.shields.io/badge/Author-Erik%20Persson-purple?style=for-the-badge
 [author-shield2]: https://img.shields.io/badge/Author-Frida%20Sundelin-purple?style=for-the-badge
@@ -34,7 +34,7 @@ The goal is to investigate and detect **Stored Cross-Site Scripting (Stored XSS)
 
 [stars-shield]: https://img.shields.io/github/stars/Dexetivia/DAT602-project?style=for-the-badge
 [stars-url]: https://github.com/Dexetivia/DAT602-project/stargazers
-[build-shield]: https://img.shields.io/github/actions/workflow/status/erikpersson0884/screenit2/.github/workflows/tests.yml?branch=main&style=for-the-badge
+[build-shield]: https://img.shields.io/github/actions/workflow/status/Dexetivia/DAT602-project/.github/workflows/tests.yml?branch=main&style=for-the-badge
 [build-url]: https://github.com/Dexetivia/DAT602-project/actions
 
 
